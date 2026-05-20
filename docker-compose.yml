@@ -19,6 +19,7 @@ services:
       PHP_MAX_EXECUTION_TIME: "600"
       PHP_UPLOAD_MAX_FILESIZE: "64M"
       PHP_POST_MAX_SIZE: "64M"
+      TRUSTED_PROXIES: ${TRUSTED_PROXIES:-}
     env_file:
       - ./api/.env
     depends_on:
